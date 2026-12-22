@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data
+data/bronze/*
+data/gold/*
+*.parquet
+*.duckdb
+!data/**/.gitkeep
